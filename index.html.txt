@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <!-- 🎯 核心防線：強迫手機瀏覽器保持 1:1 比例，絕對不允許畫面被縮小 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>鑫馬國際物流系統</title>
+  <style>
+    body, html { margin: 0; padding: 0; overflow: hidden; height: 100%; background-color: #f4f6f9; }
+    
+    /* 🎯 鑫馬專屬隱形裁剪面罩機制 */
+    .crop-container {
+      position: absolute;
+      top: -46px;                  /* 🚀 關鍵核心：強行往上推擠 46 像素，完美把 Google 橫條擠出螢幕視野外 */
+      left: 0;
+      width: 100vw;
+      height: calc(100vh + 46px);  /* 🚀 關鍵核心：將底部被推上去的長度拉回來補滿，確保不留白邊 */
+    }
+    iframe { width: 100%; height: 100%; border: none; }
+  </style>
+</head>
+<body>
+
+  <div class="crop-container">
+    <!-- 🔗 網址替換站：請把下方 src="" 裡面的範例網址，換成你原本那串長長的 Google 官方 exec 網址 -->
+    <iframe src="https://script.google.com/macros/s/AKfycbx-pqRgqo4SNJWPU6fjkbky7XTRIf0WkO0Lw83Wm2bskXOif7n0UFRYLXi0W4vwcJJY/exec"></iframe>
+  </div>
+
+</body>
+</html>
